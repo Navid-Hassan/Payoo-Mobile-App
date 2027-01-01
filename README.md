@@ -5,11 +5,8 @@ A fully functional bank payment system web application with multi-user support, 
 
 ---
 
-## 👥 **Team Members**
-- **Navid Hassan** (Project Lead)
-- Demo User Two
-- Demo User Three  
-- Demo User Four
+## 👤 **Developer**
+- **Navid Hassan**
 
 ---
 
