@@ -124,7 +124,7 @@ payooo-bank-system/
 - Balance updates in real-time
 
 ### **✅ Multi-User Support**
-- Separate accounts for team members
+- Separate accounts for demo users
 - Isolated transactions and balances
 - Personalized greetings
 
@@ -144,7 +144,7 @@ payooo-bank-system/
 ## 📝 **What Makes This Project Unique**
 
 1. **Real Database Usage** - Not just frontend simulation
-2. **Team Collaboration Ready** - Built for 4 users to work together
+2. **Multi-User Demo** - Four demo accounts can send money to each other
 3. **Production-like Features** - Form validation, error handling, data persistence
 4. **Professional Polish** - Animations, responsive design, user feedback
 
@@ -166,11 +166,10 @@ payooo-bank-system/
 
 ## 📄 **License**
 University Project - Capstone 2  
-© 2024 Payooo Team
+© 2024 Navid Hassan
 
 ---
 
 ## 🙏 **Acknowledgments**
 - Thanks to our course instructor for guidance
-- Team members for collaboration
 - Online resources for learning materials
