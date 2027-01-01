@@ -284,10 +284,10 @@ function setupEventListeners() {
   document.getElementById("reset-demo-btn").addEventListener("click", () => {
     if (confirm("Reset all users to original balances? Transactions will be kept.")) {
       const originalUsers = [
-        { name: "Navid Hassan", mobile: 01000000001, pin: 1111, balance: 50000 },
-        { name: "Demo User Two", mobile: 01000000002, pin: 2222, balance: 60000 },
-        { name: "Demo User Three", mobile: 01000000003, pin: 3333, balance: 75000 },
-        { name: "Demo User Four", mobile: 01000000004, pin: 4444, balance: 55000 }
+        { name: "Demo User One", mobile: "01000000001", pin: 1111, balance: 50000 },
+        { name: "Demo User Two", mobile: "01000000002", pin: 2222, balance: 60000 },
+        { name: "Demo User Three", mobile: "01000000003", pin: 3333, balance: 75000 },
+        { name: "Demo User Four", mobile: "01000000004", pin: 4444, balance: 55000 }
       ];
       
       localStorage.setItem("payoooUsers", JSON.stringify(originalUsers));

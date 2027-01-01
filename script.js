@@ -7,7 +7,7 @@ localStorage.clear();
 
 // Store users with EXACT 11-digit numbers
 const users = [
-  { name: "Navid Hassan", mobile: "01000000001", pin: 1111, balance: 50000 },
+  { name: "Demo User One", mobile: "01000000001", pin: 1111, balance: 50000 },
   { name: "Demo User Two", mobile: "01000000002", pin: 2222, balance: 60000 },
   { name: "Demo User Three", mobile: "01000000003", pin: 3333, balance: 75000 },
   { name: "Demo User Four", mobile: "01000000004", pin: 4444, balance: 55000 }

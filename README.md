@@ -82,7 +82,7 @@ payooo-bank-system/
 
 | User | Mobile Number | PIN | Initial Balance |
 |------|---------------|-----|-----------------|
-| Navid Hassan | 01000000001 | 1111 | $50,000 |
+| Demo User One | 01000000001 | 1111 | $50,000 |
 | Demo User Two | 01000000002 | 2222 | $60,000 |
 | Demo User Three | 01000000003 | 3333 | $75,000 |
 | Demo User Four | 01000000004 | 4444 | $55,000 |
