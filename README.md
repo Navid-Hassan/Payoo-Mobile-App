@@ -143,7 +143,7 @@ payooo-bank-system/
 
 ## 📝 **What Makes This Project Unique**
 
-1. **Real Database Usage** - Not just frontend simulation
+1. **Browser-Based Storage** - Uses localStorage to keep balances and transactions, with no server
 2. **Multi-User Demo** - Four demo accounts can send money to each other
 3. **Production-like Features** - Form validation, error handling, data persistence
 4. **Professional Polish** - Animations, responsive design, user feedback
